@@ -1,13 +1,13 @@
 {
   "name": "Tênis no Saibro",
   "short_name": "Tênis",
-  "description": "Tênis 3D em primeira pessoa numa quadra de saibro: contra o bot, com um amigo ou treinando.",
+  "description": "Tênis 3D numa quadra de saibro: contra o bot, com um amigo ou treinando.",
   "lang": "pt-BR",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
-  "orientation": "landscape",
+  "orientation": "portrait",
   "background_color": "#3a1a0d",
   "theme_color": "#3a1a0d",
   "icons": [
