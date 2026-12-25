@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tênis no Saibro</title>
+<meta name="description" content="Tênis 3D em primeira pessoa numa quadra de saibro: o mouse, ou o dedo, é a sua raquete. Contra o bot, com um amigo ou treinando.">
+<meta name="theme-color" content="#3a1a0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14.500' fill='%23d8e44c'/%3E%3Cg fill='none' stroke='%23fdfdf0' stroke-width='2.200'%3E%3Cpath d='M5.500 6.500c7 4 7 15 0 19M26.500 6.500c-7 4-7 15 0 19'/%3E%3C/g%3E%3C/svg%3E">
+<style>html,body{background:#3a1a0d;height:100%;margin:0;overflow:hidden}#game{touch-action:none;outline:none;width:100vw;height:100vh;display:block;position:fixed;inset:0}@media (pointer:coarse){#game{width:100%;height:100dvh}}</style>
+  <script type="module" crossorigin src="./bundles/main-tke9KNFI.js"></script>
+  <link rel="stylesheet" crossorigin href="./bundles/main-Bqy5AdCN.css">
+</head>
+<body>
+<canvas id="game" tabindex="-1" aria-label="Quadra de tênis"></canvas>
+<div id="ui"></div>
+<style>#loading{z-index:90;color:#f9f1e2;background:#3a1a0d;flex-direction:column;justify-content:center;align-items:center;font-family:Segoe UI Variable Text,Segoe UI,system-ui,-apple-system,Roboto,sans-serif;transition:opacity .7s,visibility .7s;display:flex;position:fixed;inset:0;overflow:hidden}#loading.is-done{opacity:0;visibility:hidden;pointer-events:none}#loading .chao{object-fit:cover;width:100%;height:100%;position:absolute;inset:0}#loading .luz{background:radial-gradient(90vmax 60vmax at 82% -8%,#ffd68c57,#0000 70%),radial-gradient(75vmax 52vmax,#0000 40%,#180903b8);position:absolute;inset:0}#loading .linhas{width:min(150vh,88vw);position:absolute;top:50%;left:50%;overflow:visible;transform:translate(-50%,-50%)}#loading .linhas path{fill:none;stroke:#f8f3e6;stroke-width:6px}#loading .linhas .g{stroke-opacity:.1}#loading .linhas .r{stroke-opacity:.92;stroke-dasharray:100 200;stroke-dashoffset:calc(100 - 100 * var(--k,0));transition:stroke-dashoffset .5s cubic-bezier(.3,.8,.3,1)}#loading .rede{stroke-opacity:.55;stroke-dasharray:3 3;stroke:#1a120d!important;stroke-width:5px!important}#loading .meio{background:radial-gradient(closest-side,#280f05c7,#280f0580 55%,#0000);flex-direction:column;align-items:center;padding:9vmin 22vmin;display:flex;position:relative}#loading h1{letter-spacing:-.01em;background:linear-gradient(#fff5d8 14%,#ecc67d 55%,#b27c30 92%);color:#0000;filter:drop-shadow(0 .7vmin 1.2vmin #0009);-webkit-background-clip:text;background-clip:text;margin:0;padding:0 .04em .02em;font:700 clamp(84px,21vmin,240px)/1 Palatino Linotype,Palatino,Book Antiqua,Georgia,serif;position:relative}#loading h1 span{-webkit-text-fill-color:transparent;position:relative}#loading h1 span:after{content:"";will-change:transform;background:radial-gradient(circle at 36% 28%,#fbffb4,#d8e44c 48%,#7c8a1a);border-radius:50%;width:.2em;height:.2em;margin-left:-.1em;animation:.95s cubic-bezier(.3,0,.7,1) infinite alternate ld-bola;position:absolute;top:.245em;left:50%}#loading .sub{color:#fdf7e8;text-shadow:0 2px 6px #280c03cc;margin-top:-.4vmin;font:italic 700 clamp(26px,5.6vmin,66px)/1.1 Palatino Linotype,Palatino,Georgia,serif}#loading .lbl{color:#f9f1e2db;text-shadow:0 1px 4px #2a1006;min-height:1.5em;margin-top:2.6vmin;font-size:clamp(15px,2vmin,21px)}#loading .err{text-align:center;background:#26140cf0;border:1px solid #ff966e99;border-radius:14px;max-width:min(520px,86vw);margin-top:18px;padding:16px 20px;line-height:1.5;display:none}#loading .err button{color:#291703;cursor:pointer;background:linear-gradient(#f8e6b6,#dfb669 48%,#b98338);border:0;border-radius:12px;margin:12px auto 0;padding:10px 22px;font:600 16px/1.2 inherit;display:block}#loading.is-error .err{display:block}#loading.is-error .lbl{display:none}@keyframes ld-bola{0%{transform:translateY(0)scale(1.06,.94)}8%{transform:none}to{transform:translateY(-.2em)}}@media (pointer:coarse){html{touch-action:manipulation;-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior:none}#loading{height:100vh;height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);box-sizing:border-box;bottom:auto}#loading .lbl{text-align:center;margin-top:14px;font-size:16px}#loading .sub{font-size:28px}#loading .err button{touch-action:manipulation;min-height:46px}}@media (pointer:coarse) and (orientation:portrait){#loading .linhas{width:min(82vh,186vw);width:min(82dvh,186vw);transform:translate(-50%,-50%)rotate(90deg)}#loading .meio{padding:90px 40px}#loading h1{font-size:clamp(84px,27vw,150px)}}@media (pointer:coarse) and (orientation:landscape){#loading .linhas{width:min(196vh,92vw);width:min(196dvh,92vw)}#loading .meio{padding:40px 90px}#loading h1{font-size:clamp(84px,30vh,150px)}}@media (prefers-reduced-motion:reduce){#loading *{transition:none!important;animation:none!important}}</style>
+<div id="loading" role="status" aria-live="polite">
+  <img class="chao" src="./assets/tex/abertura.webp" alt="">
+  <svg class="linhas" viewBox="0 0 1200 554" aria-hidden="true"></svg><div class="luz"></div>
+  <div class="meio"><h1 aria-label="Tênis">Tên<span>ı</span>s</h1><div class="sub">no saibro</div><div class="lbl">Abrindo a quadra</div>
+    <div class="err"><b>O jogo não abriu.</b> <span></span><button type="button" onclick="location.reload()">Tentar de novo</button></div></div>
+</div>
+<script>
+  window.tnLoading = (function () {
+    var el = document.getElementById('loading'), g = el.querySelector('.linhas'), top = 0, html = '';
+    // [comeca, termina, caminho]: fora, simples, linhas de saque, meio
+    var L = [[0, .45, 'M600 3H3V551H1197V3Z'], [.4, .62, 'M3 71H1197M1197 483H3'], [.6, .82, 'M277 71V483M923 71V483'], [.8, 1, 'M277 277H923M3 277H24M1197 277H1176']];
+    L.forEach(function (l) { html += '<path class="g" d="' + l[2] + '"/>'; }); html += '<path class="rede" d="M600-34V96M600 478V588"/>';
+    // cal tremida: a linha reta vira um caminho de passinhos tortos (sem filtro, que a placa refaria a cada quadro)
+    function treme(d) { var o = '', x = 0, y = 0, fecha = null, t = 0; function vai(X, Y) { var n = Math.max(1, Math.round(Math.hypot(X - x, Y - y) / 4)), i, h = Y === y; for (i = 1; i <= n; i++) { t++; var e = Math.sin(t * 1.9) * .55 + Math.sin(t * .37 + 2) * .5 + Math.sin(t * 2.63) * .6; o += 'L' + (x + (X - x) * i / n + (h ? 0 : e)).toFixed(1) + ' ' + (y + (Y - y) * i / n + (h ? e : 0)).toFixed(1); } x = X; y = Y; }
+      d.replace(/([MHVZ])([-\d.]*)[ ]?([-\d.]*)/g, function (_, c, a, b) { if (c === 'M') { x = +a; y = +b; fecha = [x, y]; o += 'M' + x + ' ' + y; } else if (c === 'H') vai(+a, y); else if (c === 'V') vai(x, +a); else vai(fecha[0], fecha[1]); }); return o; }
+    L.forEach(function (l, i) { l[2].split(/(?=M)/).forEach(function (d) { html += '<path class="r" pathLength="100" data-i="' + i + '" d="' + treme(d) + '"/>'; }); });
+    g.innerHTML = html; var R = [].slice.call(g.querySelectorAll('.r'));
+    return {
+      set: function (p, text) { top = Math.max(top, Math.min(1, p || 0)); R.forEach(function (r) { var l = L[r.dataset.i]; r.style.setProperty('--k', Math.max(0, Math.min(1, (top - l[0]) / (l[1] - l[0]))).toFixed(3)); }); if (text) el.querySelector('.lbl').textContent = text; },
+      done: function () { this.set(1); setTimeout(function () { el.className = 'is-done'; setTimeout(function () { el.remove(); }, 900); }, 120); },
+      error: function (text) { el.className = 'is-error'; el.querySelector('.err span').textContent = text || ''; }
+    };
+  })();
+</script>
+<noscript>Este jogo precisa de JavaScript.</noscript>
+</body>
+</html>
